@@ -1,0 +1,2 @@
+# nexu-viper
+Trading bot
